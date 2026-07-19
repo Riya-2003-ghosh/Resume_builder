@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ledgerline — Build a resume that clears the screen and the room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Public+Sans:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400..700;1,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="resume.css">
+</head>
+<body>
+
+<!-- ============================================================= LANDING ============================================================= -->
+<section class="screen active" id="screen-landing">
+  <nav class="nav">
+    <div class="brand"><span class="brand-mark"></span>Ledgerline</div>
+    <div class="nav-links" id="navLinks">
+      <a href="#features">Features</a>
+      <a href="#templates">Templates</a>
+      <a href="#how">How it works</a>
+    </div>
+    <div class="nav-cta">
+      <button class="btn btn-ghost btn-sm" id="themeToggleLanding">🌙 Dark</button>
+      <button class="btn btn-primary" id="ctaStart">Start building — free</button>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-nav-sheet" id="mobileNavSheet">
+    <a href="#features">Features</a>
+    <a href="#templates">Templates</a>
+    <a href="#how">How it works</a>
+  </div>
+
+  <div class="hero">
+    <div>
+      <span class="eyebrow">Built for how hiring actually works in 2026</span>
+      <h1>A resume that survives the <em>ATS scan</em> and the <em>six-second glance.</em></h1>
+      <p class="lead">Ledgerline is a resume builder for students, career-switchers, and working professionals in any field. Pick a template, write in plain language, and watch a live job-match score tell you exactly what a recruiter's software will notice — before you hit send.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="ctaStart2">Build my resume</button>
+        <button class="btn btn-ghost" id="ctaTemplates">Browse 6 templates</button>
+      </div>
+      <div class="hero-proof">
+        <div><b>0 signups</b>no account needed</div>
+        <div><b>6 templates</b>student to executive</div>
+        <div><b>1 file</b>runs entirely in your browser</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-stage">
+        <div class="doc-title"></div>
+        <div class="doc-line w1"><span></span></div>
+        <div class="doc-line w2"><span></span></div>
+        <div class="doc-line w3"><span></span></div>
+        <div class="doc-line w4"><span></span></div>
+        <div class="doc-line w5"><span></span></div>
+      </div>
+      <div class="hero-seal">
+        <svg viewBox="0 0 112 112"><circle cx="56" cy="56" r="48" fill="none" stroke="#E7F3EC" stroke-width="8"/><circle cx="56" cy="56" r="48" fill="none" stroke="#3E8E63" stroke-width="8" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="60" transform="rotate(-90 56 56)"/></svg>
+        <div class="num">80%</div>
+        <div class="lbl">Job Match</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="features">
+    <div class="section-head reveal">
+      <span class="section-tag">Why it's different</span>
+      <h2>Not just a form that spits out a PDF.</h2>
+      <p>Every resume tool lets you fill in boxes. Ledgerline tells you whether what you wrote will actually work — against a real job description, an ATS parser, and a recruiter with 6 seconds to spare.</p>
+    </div>
+    <div class="bento">
+      <div class="card b1 reveal">
+        <div>
+          <span class="tag">Signature feature</span>
+          <h3>Live job-match scoring</h3>
+          <p>Paste any job description. Ledgerline compares its language to your resume in real time, scores the overlap, and lists the exact keywords you're missing — the same way applicant tracking software does.</p>
+        </div>
+        <svg class="mini-gauge" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="#E4E7EE" stroke-width="7"/><circle cx="32" cy="32" r="26" fill="none" stroke="#2C3968" stroke-width="7" stroke-linecap="round" stroke-dasharray="163.4" stroke-dashoffset="45" transform="rotate(-90 32 32)"/></svg>
+      </div>
+      <div class="card b2 reveal">
+        <div><span class="tag">Writing help</span><h3>Impact &amp; verb checks</h3><p>Ledgerline flags bullet points with no numbers and weak openers, and suggests stronger action verbs — the two habits that separate junior from senior-sounding resumes.</p></div>
+      </div>
+      <div class="card b3 reveal"><div><span class="tag">Any field</span><h3>Role presets</h3><p>One click reorders sections for students, switchers, or executives.</p></div></div>
+      <div class="card b4 reveal"><div><span class="tag">Portable</span><h3>Export &amp; import JSON</h3><p>Your data, not ours. Save a file, reload it anytime.</p></div></div>
+      <div class="card b5 reveal"><div><span class="tag">Design control</span><h3>Accent colour &amp; font pairing</h3><p>Every template accepts a custom accent colour and a serif, sans, or mono type pairing — so "modern" doesn't mean identical.</p></div></div>
+      <div class="card b6 reveal">
+        <div><span class="tag">Print-ready</span><h3>Page-break awareness</h3><p>Most builders let a bullet point split silently across pages. Ledgerline shows you exactly where page 2 begins while you're still editing, so nothing gets cut mid-sentence at the printer.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="templates">
+    <div class="section-head reveal">
+      <span class="section-tag">Six templates, one data set</span>
+      <h2>Switch templates without retyping anything.</h2>
+      <p>Your content lives in one place. Try it as a clean Modern layout, then flip to Creative or Technical — everything carries over instantly.</p>
+    </div>
+    <div class="tpl-scroll" id="templateGallery"></div>
+  </div>
+
+  <div class="section">
+    <div class="quote-row">
+      <div class="quote-card reveal">
+        <p>"I switched templates twice while applying — Technical for one company, Creative for another — without retyping a single line."</p>
+        <span>Priya N. · Data Analyst → Product</span>
+      </div>
+      <div class="quote-card reveal">
+        <p>"The missing-keyword list caught three terms from the job post I'd never have thought to add myself."</p>
+        <span>Marcus T. · Recent Graduate</span>
+      </div>
+      <div class="quote-card reveal">
+        <p>"The page-break line saved me from submitting a resume that cut a bullet point in half on page two."</p>
+        <span>Farah A. · Operations Manager</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="how">
+    <div class="section-head reveal">
+      <span class="section-tag">How it works</span>
+      <h2>Four steps, no account required.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-num">01</div><h3>Pick a template</h3><p>Choose by field — Technical for engineers, Creative for designers, Executive for leadership, or Minimal for anyone who wants pure clarity.</p></div>
+      <div class="step reveal"><div class="step-num">02</div><h3>Fill in your story</h3><p>Add experience, education, projects and skills. Reorder or hide any section — students can lead with education, professionals can lead with experience.</p></div>
+      <div class="step reveal"><div class="step-num">03</div><h3>Check your match score</h3><p>Paste a real job posting. See your keyword overlap, missing terms, and writing-strength score update live.</p></div>
+      <div class="step reveal"><div class="step-num">04</div><h3>Export</h3><p>Print straight to PDF, or save your data as a JSON file to keep editing later — on this device or any other.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="ledger">
+      <div class="cell"><span class="n">6</span><span class="l">Field-tuned templates</span></div>
+      <div class="cell"><span class="n">3</span><span class="l">Font pairings per resume</span></div>
+      <div class="cell"><span class="n">0</span><span class="l">Accounts or logins</span></div>
+      <div class="cell"><span class="n">100%</span><span class="l">Runs client-side</span></div>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <div class="brand"><span class="brand-mark"></span>Ledgerline</div>
+    <small>Built for students, switchers, and everyone in between. Your data stays in your browser tab.</small>
+  </footer>
+</section>
+
+<!-- ============================================================= BUILDER ============================================================= -->
+<section class="screen" id="screen-builder">
+  <div class="app-shell" data-theme="light" id="appShell">
+    <div class="topbar">
+      <div class="brand"><span class="brand-mark"></span>Ledgerline</div>
+      <div class="topbar-sep"></div>
+      <div class="tpl-switch" id="tplSwitch"></div>
+      <div class="mobile-switch">
+        <button class="btn btn-sm btn-ghost active" id="mobileEditBtn">Edit</button>
+        <button class="btn btn-sm btn-ghost" id="mobilePreviewBtn">Preview</button>
+      </div>
+      <div class="topbar-right">
+        <button class="seal-btn" id="strengthSeal" title="Profile strength">
+          <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="none" stroke="#E4E7EE" stroke-width="5"/><circle id="strengthArc" cx="22" cy="22" r="18" fill="none" stroke="#3E8E63" stroke-width="5" stroke-linecap="round" stroke-dasharray="113" stroke-dashoffset="113" transform="rotate(-90 22 22)"/></svg>
+          <span class="seal-num" id="strengthNum">0%</span>
+        </button>
+        <button class="btn btn-icon" id="themeToggleApp" title="Toggle dark UI">🌙</button>
+        <button class="btn btn-ghost btn-sm" id="btnImport">Import JSON</button>
+        <input type="file" id="importFile" accept=".json" class="visually-hidden">
+        <button class="btn btn-ghost btn-sm" id="btnExport">Export JSON</button>
+        <button class="btn btn-accent btn-sm" id="btnPrint">Download PDF</button>
+        <button class="btn btn-ghost btn-sm" id="btnBackHome">Exit</button>
+      </div>
+    </div>
+
+    <div class="builder-main" id="builderMain">
+      <div class="form-panel">
+        <div class="tabs" id="tabBar"></div>
+        <div class="tab-panels" id="tabPanels"></div>
+      </div>
+
+      <div class="preview-panel">
+        <div class="preview-toolbar">
+          <span class="page-badge" id="pageBadge">Page 1 of 1</span>
+          <div class="zoom-controls">
+            <button class="btn btn-icon btn-sm" id="zoomOut">−</button>
+            <span id="zoomLabel">70%</span>
+            <button class="btn btn-icon btn-sm" id="zoomIn">+</button>
+          </div>
+        </div>
+        <div class="preview-scroll">
+          <div class="resume-paper-wrap" id="resumePaperWrap">
+            <div class="resume-paper" id="resumePaper"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="resume.js" defer></script>
+</body>
+</html>
